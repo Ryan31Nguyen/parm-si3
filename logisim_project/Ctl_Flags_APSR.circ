@@ -224,6 +224,7 @@ end type_architecture;
       <a name="label" val="Reg_3"/>
       <a name="labelfont" val="SansSerif bold 6"/>
     </comp>
+    <comp lib="0" loc="(540,140)" name="Constant"/>
     <comp lib="0" loc="(540,160)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="label" val="Clk"/>
