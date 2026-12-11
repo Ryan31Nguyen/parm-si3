@@ -111,8 +111,8 @@
       <circ-port dir="in" pin="140,280" x="80" y="190"/>
       <circ-port dir="in" pin="140,350" x="90" y="200"/>
       <circ-port dir="in" pin="140,430" x="100" y="210"/>
-      <circ-port dir="out" pin="1330,280" x="120" y="220"/>
       <circ-port dir="out" pin="1370,410" x="150" y="200"/>
+      <circ-port dir="out" pin="1410,280" x="120" y="220"/>
     </appear>
     <comp lib="0" loc="(1000,150)" name="Tunnel">
       <a name="facing" val="east"/>
@@ -231,13 +231,6 @@
       <a name="facing" val="east"/>
       <a name="label" val="N"/>
     </comp>
-    <comp lib="0" loc="(1330,280)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="S"/>
-      <a name="type" val="output"/>
-      <a name="width" val="32"/>
-    </comp>
     <comp lib="0" loc="(1340,1290)" name="Constant">
       <a name="facing" val="north"/>
       <a name="value" val="0x0"/>
@@ -277,6 +270,13 @@
     <comp lib="0" loc="(140,430)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="label" val="CarryIn"/>
+    </comp>
+    <comp lib="0" loc="(1410,280)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="S"/>
+      <a name="type" val="output"/>
+      <a name="width" val="32"/>
     </comp>
     <comp lib="0" loc="(1440,1170)" name="Tunnel">
       <a name="label" val="V"/>
@@ -949,11 +949,11 @@
     <comp lib="3" loc="(690,620)" name="Multiplier">
       <a name="width" val="32"/>
     </comp>
-    <comp lib="6" loc="(1182,880)" name="Text">
+    <comp lib="6" loc="(1180,880)" name="Text">
       <a name="font" val="SansSerif bold 18"/>
       <a name="text" val="Calcule Flag V"/>
     </comp>
-    <comp lib="6" loc="(1186,99)" name="Text">
+    <comp lib="6" loc="(1185,95)" name="Text">
       <a name="font" val="SansSerif bold 18"/>
       <a name="text" val="Output + flags Z and N"/>
     </comp>
@@ -961,19 +961,19 @@
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Note 2: assume that shift &gt; 0 for LSL and LSR"/>
     </comp>
-    <comp lib="6" loc="(481,882)" name="Text">
+    <comp lib="6" loc="(480,880)" name="Text">
       <a name="font" val="SansSerif bold 18"/>
       <a name="text" val="Calcule Flag C"/>
     </comp>
-    <comp lib="6" loc="(561,21)" name="Text">
+    <comp lib="6" loc="(560,20)" name="Text">
       <a name="font" val="SansSerif bold 18"/>
       <a name="text" val="Operations"/>
     </comp>
-    <comp lib="6" loc="(72,530)" name="Text">
+    <comp lib="6" loc="(70,530)" name="Text">
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Note: for ROR, C = N"/>
     </comp>
-    <comp lib="6" loc="(96,40)" name="Text">
+    <comp lib="6" loc="(95,40)" name="Text">
       <a name="font" val="SansSerif bold 18"/>
       <a name="text" val="Input"/>
     </comp>
@@ -1045,7 +1045,7 @@
     <wire from="(1210,210)" to="(1230,210)"/>
     <wire from="(1210,230)" to="(1210,280)"/>
     <wire from="(1210,230)" to="(1230,230)"/>
-    <wire from="(1210,280)" to="(1330,280)"/>
+    <wire from="(1210,280)" to="(1410,280)"/>
     <wire from="(1220,340)" to="(1220,360)"/>
     <wire from="(1230,330)" to="(1250,330)"/>
     <wire from="(1270,220)" to="(1290,220)"/>
