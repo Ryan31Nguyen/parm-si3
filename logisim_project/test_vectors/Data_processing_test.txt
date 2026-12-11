@@ -1,0 +1,4 @@
+Instruction[16] Enable Rn[3] Rd[3] Rm[3] ALU_Opcode[4] Flags_Update_Mask[4]
+0x000f		0      0x0   0x0   0x0	 0x0		0x0
+
+
